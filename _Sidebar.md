@@ -1,1 +1,1 @@
-프로젝트 회의록
+[프로젝트 회의록](https://github.com/071yoon/AR-Note/wiki/회의록)
